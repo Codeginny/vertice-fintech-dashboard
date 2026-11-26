@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@theme {
+  --color-grafito-950: #101014;
+  --color-grafito-900: #18181f;
+  --color-grafito-800: #22222b;
+  --color-grafito-700: #2a2a35;
+  --color-grafito-400: #9a9aab;
+  --color-grafito-200: #d9d9e3;
+  --color-marca: #6d5dfc;
+  --color-marca-profundo: #4b3bd6;
+  --color-marca-suave: #dcd8ff;
+  --color-exito: #2bd49a;
+  --color-alerta: #ff9f43;
+  --color-peligro: #ff5d6c;
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Sora", "Inter", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+body {
+  background:
+    radial-gradient(1200px 500px at 50% -200px, rgb(109 93 252 / 0.18), transparent 70%),
+    var(--color-grafito-950);
+  color: var(--color-grafito-200);
+}
+
+h1, h2 { font-family: var(--font-display); letter-spacing: -0.02em; }
