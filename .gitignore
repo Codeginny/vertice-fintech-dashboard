@@ -1,0 +1,26 @@
+# Dependencias y build
+node_modules/
+.next/
+*.tsbuildinfo
+
+# Entorno y secretos
+.env
+.env.*
+!.env.example
+
+# Configuración local del editor y herramientas
+.claude/
+.vscode/
+.idea/
+
+# Notas de planificación personales
+PLAN.md
+docs/ALCANCE_V1.md
+
+# Datos reales: nunca al repo
+.data/
+datos/
+*.csv
+!plantillas/*.csv
+!public/plantilla_eventos.csv
+!docs/05-gestion/backlog-jira.csv
