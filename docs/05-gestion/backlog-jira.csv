@@ -1,0 +1,26 @@
+Issue Type,Summary,Epic Link,Story Points,Sprint,Status,Labels
+Epic,E1. Ingesta confiable,,,,Done,
+Epic,E2. Rentabilidad del día,,,,Done,
+Epic,E3. Motor de reglas,,,,Done,
+Epic,E4. Transacciones y conciliación,,,,Done,
+Epic,E5. Planificación,,,,Done,
+Story,S1. Un cobro entra por API y se ve en Hoy,E1. Ingesta confiable,3,Sprint 1,Done,slice
+Story,S2. El mismo cobro no suma dos veces,E1. Ingesta confiable,2,Sprint 1,Done,slice;rnf-idempotencia
+Story,S3. Punto de equilibrio dinámico del día,E2. Rentabilidad del día,5,Sprint 1,Done,slice
+Story,Caja disponible contra ganado por liquidar,E2. Rentabilidad del día,2,Sprint 1,Done,rnf-saldos
+Story,S4. Webhook de Lemon Squeezy con firma HMAC,E1. Ingesta confiable,5,Sprint 2,Done,slice;rnf-autenticidad
+Story,S5. Reembolso que revierte el cobro original,E4. Transacciones y conciliación,3,Sprint 2,Done,slice;rnf-reversion
+Story,S6. Semáforo con 7 reglas explicables,E3. Motor de reglas,5,Sprint 2,Done,slice
+Story,S8a. Metas con fecha estimada,E5. Planificación,3,Sprint 3,Done,slice
+Story,S8b. Simulador ¿qué pasa si…?,E5. Planificación,5,Sprint 3,Done,slice
+Story,S8c. Proyección única para Metas y simulador,E5. Planificación,2,Sprint 3,Done,deuda
+Story,S9. Carga rápida y CSV con plantilla,E1. Ingesta confiable,5,Sprint 4,Done,slice
+Story,S7a. Estados derivados de cada transacción,E4. Transacciones y conciliación,2,Sprint 4,Done,slice
+Story,S7b. Payout contra movimientos,E4. Transacciones y conciliación,3,Sprint 4,Done,slice
+Story,S7c. Excepciones de conciliación accionables,E4. Transacciones y conciliación,3,Sprint 4,Done,slice
+Story,Reglas editables sin tocar código,E3. Motor de reglas,2,Sprint 4,Done,slice
+Bug,Metas y simulador daban fechas distintas para la misma meta,E5. Planificación,1,Sprint 3,Done,bug-por-definicion
+Bug,Fecha imposible en el CSV mostraba un error técnico,E1. Ingesta confiable,1,Sprint 4,Done,bug-por-definicion
+Story,Exportar excepciones de conciliación a CSV,E4. Transacciones y conciliación,2,Backlog,To Do,
+Story,Contracargos con plazo de disputa,E4. Transacciones y conciliación,5,Backlog,To Do,
+Story,Adaptador de Stripe,E1. Ingesta confiable,3,Backlog,To Do,
