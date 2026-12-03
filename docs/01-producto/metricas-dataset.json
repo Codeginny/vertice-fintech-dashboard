@@ -1,0 +1,111 @@
+{
+  "fuente": "Online Retail II · UCI Machine Learning Repository · CC BY 4.0 · doi:10.24432/C5CG6D",
+  "periodo": "2010-12 a 2011-11",
+  "moneda": "GBP",
+  "north_star_ingreso_neto_anual": 9324766,
+  "ingreso_bruto": 9633408,
+  "tasa_reembolso_pct": 3.2,
+  "facturas": 18957,
+  "ticket_promedio": 508.17,
+  "clientes_con_compra": 4293,
+  "clientes_recurrentes_pct": 63.9,
+  "cancelaciones": 3300,
+  "mensual": [
+    {
+      "mes": "2010-12",
+      "bruto": 775718,
+      "reembolsos": 17548,
+      "facturas": 1550,
+      "clientes": 884,
+      "neto": 758170
+    },
+    {
+      "mes": "2011-01",
+      "bruto": 670439,
+      "reembolsos": 91525,
+      "facturas": 1081,
+      "clientes": 739,
+      "neto": 578914
+    },
+    {
+      "mes": "2011-02",
+      "bruto": 507867,
+      "reembolsos": 8336,
+      "facturas": 1093,
+      "clientes": 757,
+      "neto": 499531
+    },
+    {
+      "mes": "2011-03",
+      "bruto": 689842,
+      "reembolsos": 10504,
+      "facturas": 1440,
+      "clientes": 973,
+      "neto": 679338
+    },
+    {
+      "mes": "2011-04",
+      "bruto": 515470,
+      "reembolsos": 33316,
+      "facturas": 1235,
+      "clientes": 853,
+      "neto": 482154
+    },
+    {
+      "mes": "2011-05",
+      "bruto": 740036,
+      "reembolsos": 8948,
+      "facturas": 1668,
+      "clientes": 1054,
+      "neto": 731088
+    },
+    {
+      "mes": "2011-06",
+      "bruto": 737684,
+      "reembolsos": 13714,
+      "facturas": 1525,
+      "clientes": 990,
+      "neto": 723970
+    },
+    {
+      "mes": "2011-07",
+      "bruto": 688253,
+      "reembolsos": 11407,
+      "facturas": 1452,
+      "clientes": 946,
+      "neto": 676845
+    },
+    {
+      "mes": "2011-08",
+      "bruto": 724308,
+      "reembolsos": 22928,
+      "facturas": 1339,
+      "clientes": 933,
+      "neto": 701380
+    },
+    {
+      "mes": "2011-09",
+      "bruto": 1028345,
+      "reembolsos": 18118,
+      "facturas": 1818,
+      "clientes": 1259,
+      "neto": 1010227
+    },
+    {
+      "mes": "2011-10",
+      "bruto": 1103331,
+      "reembolsos": 43914,
+      "facturas": 2005,
+      "clientes": 1361,
+      "neto": 1059417
+    },
+    {
+      "mes": "2011-11",
+      "bruto": 1452116,
+      "reembolsos": 28385,
+      "facturas": 2751,
+      "clientes": 1660,
+      "neto": 1423731
+    }
+  ]
+}

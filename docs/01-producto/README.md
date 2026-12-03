@@ -42,6 +42,7 @@ El backlog se cortó en **slices verticales**: cada una entrega valor de punta a
 ## Calidad de entrada
 - [Definition of Ready](definition-of-ready.md): el filtro antes de que una historia pase a desarrollo.
 - [Historias con criterios de aceptación](historias.md), en Gherkin.
+- [PRD de una página](prd.md) · [Backlog v2 priorizado con RICE](backlog-rice.md) · [Árbol de métricas con datos reales](metricas.md).
 - [Requerimientos no funcionales](requerimientos-no-funcionales.md): reintentos, reversiones y saldos.
 
 ## Qué quedó afuera y por qué
